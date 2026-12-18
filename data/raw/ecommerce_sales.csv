@@ -1,0 +1,31 @@
+order_id,order_date,customer_id,customer_name,city,product,category,quantity,unit_price,payment_method
+1001,2025-01-03,C001,Aarav,Hyderabad,Wireless Mouse,Electronics,2,599,UPI
+1002,2025-01-05,C002,Diya,Bengaluru,Notebook,Stationery,5,80,Card
+1003,2025-01-08,C003,Vihaan,Chennai,Running Shoes,Fashion,1,2499,UPI
+1004,2025-01-12,C004,Anaya,Hyderabad,USB-C Cable,Electronics,3,299,Card
+1005,2025-01-18,C005,Ishaan,Pune,Water Bottle,Home,2,450,Cash
+1006,2025-02-02,C006,Meera,Bengaluru,Bluetooth Speaker,Electronics,1,1899,UPI
+1007,2025-02-04,C001,Aarav,Hyderabad,Notebook,Stationery,4,80,UPI
+1008,2025-02-09,C007,Kabir,Mumbai,Backpack,Fashion,1,1599,Card
+1009,2025-02-14,C008,Saanvi,Chennai,Coffee Mug,Home,2,350,Cash
+1010,2025-02-21,C009,Arjun,Pune,Wireless Mouse,Electronics,1,599,UPI
+1011,2025-03-01,C010,Tara,Hyderabad,Desk Lamp,Home,1,999,Card
+1012,2025-03-06,C002,Diya,Bengaluru,Pen Set,Stationery,3,150,UPI
+1013,2025-03-11,C011,Reyansh,Mumbai,Running Shoes,Fashion,1,2499,Card
+1014,2025-03-17,C012,Myra,Chennai,USB-C Cable,Electronics,2,299,Cash
+1015,2025-03-25,C003,Vihaan,Chennai,Water Bottle,Home,1,450,UPI
+1016,2025-04-03,C013,Advik,Pune,Bluetooth Speaker,Electronics,2,1899,Card
+1017,2025-04-07,C004,Anaya,Hyderabad,Backpack,Fashion,1,1599,UPI
+1018,2025-04-13,C014,Kiara,Bengaluru,Notebook,Stationery,6,80,Cash
+1019,2025-04-19,C015,Neil,Mumbai,Coffee Mug,Home,3,350,Card
+1020,2025-04-27,C006,Meera,Bengaluru,Wireless Mouse,Electronics,2,599,UPI
+1021,2025-05-02,C016,Avni,Chennai,Desk Lamp,Home,2,999,Card
+1022,2025-05-09,C007,Kabir,Mumbai,Pen Set,Stationery,4,150,UPI
+1023,2025-05-15,C017,Rudra,Hyderabad,Running Shoes,Fashion,1,2499,Card
+1024,2025-05-20,C008,Saanvi,Chennai,Bluetooth Speaker,Electronics,1,1899,Cash
+1025,2025-05-28,C009,Arjun,Pune,Water Bottle,Home,3,450,UPI
+1026,2025-06-04,C018,Pari,Bengaluru,USB-C Cable,Electronics,4,299,Card
+1027,2025-06-10,C010,Tara,Hyderabad,Backpack,Fashion,2,1599,UPI
+1028,2025-06-16,C011,Reyansh,Mumbai,Notebook,Stationery,8,80,Cash
+1029,2025-06-22,C012,Myra,Chennai,Wireless Mouse,Electronics,1,599,Card
+1030,2025-06-29,C005,Ishaan,Pune,Coffee Mug,Home,2,350,UPI
